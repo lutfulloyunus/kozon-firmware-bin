@@ -1,9 +1,12 @@
-# Qozon datchigi — proshivka fayllari
+# Boiler sensor: firmware releases
 
-Bu repoda faqat qurilmalar yuklab oladigan tayyor fayllar bor:
+Ready-made firmware files for an ESP32 device that measures boiler inlet and outlet water temperature. The source code is in a private repository.
 
-- `firmware/version.json` — oxirgi versiya
-- `firmware/kozon.bin` — proshivka
+- `firmware/version.json`: latest version, file path, size and MD5
+- `firmware/kozon-<version>.bin`: firmware image
 
-ESP32 qurilmalar bu yerni har 6 soatda tekshiradi va yangi versiya bo'lsa o'zini yangilaydi.
-Fayllar avtomatik `publish.sh` orqali chiqariladi — qo'lda o'zgartirmang.
+Devices check this repository every 6 hours and update themselves over the air when a new version appears.
+
+C++ · ESP32 · DS18B20 · LCD 16×2 · Bluetooth setup · OTA
+
+> `publish.sh` faylni avtomatik chiqaradi. `firmware/` ichini qo'lda o'zgartirmang.
